@@ -1,0 +1,19 @@
+Où nager en Aveyron ? — application autonome (web app installable)
+
+Contenu du dossier
+- index.html : l'application complète (données incluses)
+- manifest.webmanifest, sw.js, icon-192.png, icon-512.png : ce qui permet de l'installer sur un téléphone et de l'utiliser hors connexion
+
+Mettre l'application en ligne
+Déposez TOUT le dossier (sans le renommer fichier par fichier) sur un hébergement de site web statique en https :
+GitHub Pages, Netlify, Cloudflare Pages, ou un espace web académique / de la collectivité.
+Vous obtenez une adresse (ex. https://votre-nom.github.io/nager12/) : c'est le lien à diffuser et à mettre dans un QR code.
+
+Installer sur un smartphone
+- iPhone (Safari) : bouton Partager > « Sur l'écran d'accueil »
+- Android (Chrome) : menu ⋮ > « Installer l'application » ou « Ajouter à l'écran d'accueil »
+Après une première ouverture avec réseau, l'application fonctionne aussi hors connexion.
+Le bouton « Me localiser » fonctionne quand l'application est en ligne en https.
+
+Mettre à jour les données
+Les données sont dans index.html (bloc <script id="data">). Le plus simple : demander une nouvelle version à partir d'un nouvel export uMap.
